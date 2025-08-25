@@ -1,0 +1,14 @@
+langchain
+python-dotenv
+langchain-openai
+ipykernel
+beautifulsoup4
+langchain-community
+faiss-cpu
+streamlit
+langchain-groq
+langchain_core
+langchain_huggingface
+sentence-transformers
+langchain_chroma
+langchain_text_splitters
